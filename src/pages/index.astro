@@ -63,8 +63,8 @@ import '../styles/global.css';
               <p class="font-medium text-white">Milpe, Ecuador</p>
               <p class="text-gray-400 text-[11px]">San Miguel de los Bancos</p>
               <div class="flex items-center gap-1 mt-1 text-dorado-primary text-[11px]">
-                <span id="puntuacion-promedio-hero" class="font-bold">4.9</span>
-                <span>★★★★★</span>
+                <span id="puntuacion-promedio-hero" class="font-bold">4.9</span> 
+                <span>★★★★★</span> 
                 <span class="text-gray-400 font-normal hover:underline">(ver reseñas)</span>
               </div>
             </div>
@@ -140,7 +140,7 @@ import '../styles/global.css';
               <p class="text-xs text-gray-300 mt-2 leading-relaxed font-light">3 Habitaciones privadas · Sala acogedora · Baño privado con agua caliente · Wi-Fi de alta velocidad</p>
             </div>
             <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mt-8 pt-5 border-t border-white/10 gap-4">
-              <button type="button" class="btn-detalles bg-bosque-dark hover:bg-white/10 text-dorado-light px-4 py-2.5 rounded-xl text-xs font-semibold transition border border-dorado-primary/30 flex items-center gap-2" data-cabana="familiar">
+              <button class="btn-detalles bg-bosque-dark hover:bg-white/10 text-dorado-light px-4 py-2.5 rounded-xl text-xs font-semibold transition border border-dorado-primary/30 flex items-center gap-2" data-cabana="familiar">
                 <i data-lucide="info" class="w-4 h-4 text-dorado-primary"></i> Ver detalles e interior
               </button>
               <div class="flex items-center justify-between w-full sm:w-auto gap-4">
@@ -148,7 +148,7 @@ import '../styles/global.css';
                   <span class="text-2xl font-bold text-dorado-primary">$70</span>
                   <span class="text-[11px] text-gray-400">/noche</span>
                 </div>
-                <button type="button" class="btn-reservar-card bg-dorado-primary hover:bg-dorado-light text-bosque-dark px-5 py-2.5 rounded-xl text-xs font-bold transition shadow-md flex items-center gap-1.5" data-cabana-tipo="familiar" data-nombre="Cabaña Familiar Bosque" data-precio="70">
+                <button class="btn-reservar-card bg-dorado-primary hover:bg-dorado-light text-bosque-dark px-5 py-2.5 rounded-xl text-xs font-bold transition shadow-md flex items-center gap-1.5" data-cabana-tipo="familiar" data-nombre="Cabaña Familiar Bosque" data-precio="70">
                   Reservar <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
                 </button>
               </div>
@@ -168,7 +168,7 @@ import '../styles/global.css';
               <p class="text-xs text-gray-300 mt-2 leading-relaxed font-light">1 Habitación amplia · 2 camas confortables · Sala de estar integrada · Wi-Fi · Vista al bosque</p>
             </div>
             <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mt-8 pt-5 border-t border-white/10 gap-4">
-              <button type="button" class="btn-detalles bg-bosque-dark hover:bg-white/10 text-dorado-light px-4 py-2.5 rounded-xl text-xs font-semibold transition border border-dorado-primary/30 flex items-center gap-2" data-cabana="nido">
+              <button class="btn-detalles bg-bosque-dark hover:bg-white/10 text-dorado-light px-4 py-2.5 rounded-xl text-xs font-semibold transition border border-dorado-primary/30 flex items-center gap-2" data-cabana="nido">
                 <i data-lucide="info" class="w-4 h-4 text-dorado-primary"></i> Ver detalles e interior
               </button>
               <div class="flex items-center justify-between w-full sm:w-auto gap-4">
@@ -176,7 +176,7 @@ import '../styles/global.css';
                   <span class="text-2xl font-bold text-dorado-primary">$40</span>
                   <span class="text-[11px] text-gray-400">/noche</span>
                 </div>
-                <button type="button" class="btn-reservar-card bg-dorado-primary hover:bg-dorado-light text-bosque-dark px-5 py-2.5 rounded-xl text-xs font-bold transition shadow-md flex items-center gap-1.5" data-cabana-tipo="nido" data-nombre="Cabaña Nido" data-precio="40">
+                <button class="btn-reservar-card bg-dorado-primary hover:bg-dorado-light text-bosque-dark px-5 py-2.5 rounded-xl text-xs font-bold transition shadow-md flex items-center gap-1.5" data-cabana-tipo="nido" data-nombre="Cabaña Nido" data-precio="40">
                   Reservar <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
                 </button>
               </div>
@@ -304,34 +304,10 @@ import '../styles/global.css';
                 </label>
               </div>
             </div>
-            <div class="pt-2 space-y-2.5">
-              <button
-                type="button"
-                id="btn-whatsapp-ambos"
-                class="w-full bg-emerald-600 hover:bg-emerald-500 text-white py-3.5 px-4 rounded-xl text-xs font-bold tracking-wide transition shadow-lg flex items-center justify-center gap-2 cursor-pointer"
-              >
-                <i data-lucide="message-circle" class="w-4 h-4"></i>
-                Enviar reserva a ambos WhatsApp (099 468 9899 y 098 236 3284)
+            <div class="pt-2">
+              <button type="button" id="btn-whatsapp-reserva" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white py-3.5 rounded-xl text-xs font-bold tracking-wide transition shadow-lg flex items-center justify-center gap-2">
+                <i data-lucide="message-circle" class="w-4 h-4"></i> Reservar por WhatsApp
               </button>
-
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                <button
-                  type="button"
-                  data-whatsapp="593994689899"
-                  class="btn-whatsapp-individual w-full bg-bosque-dark hover:bg-white/10 text-emerald-400 border border-emerald-500/40 py-2.5 px-3 rounded-xl text-[11px] font-semibold transition flex items-center justify-center gap-1.5 cursor-pointer"
-                >
-                  Solo WhatsApp 1 (099 468 9899)
-                </button>
-                <button
-                  type="button"
-                  data-whatsapp="593982363284"
-                  class="btn-whatsapp-individual w-full bg-bosque-dark hover:bg-white/10 text-emerald-400 border border-emerald-500/40 py-2.5 px-3 rounded-xl text-[11px] font-semibold transition flex items-center justify-center gap-1.5 cursor-pointer"
-                >
-                  Solo WhatsApp 2 (098 236 3284)
-                </button>
-              </div>
-
-              <p id="estado-envio-wa" class="text-[11px] text-dorado-light text-center hidden"></p>
             </div>
           </form>
         </div>
@@ -377,7 +353,7 @@ import '../styles/global.css';
     <!-- MODAL DE DETALLES E INTERIOR -->
     <div id="modal-cabana-detalles" class="fixed inset-0 z-50 bg-black/85 backdrop-blur-md hidden items-center justify-center p-4">
       <div class="bg-bosque-card border border-white/10 w-full max-w-2xl rounded-3xl p-6 shadow-2xl relative max-h-[90vh] overflow-y-auto">
-        <button type="button" id="close-modal-detalles" class="absolute top-4 right-4 text-gray-400 hover:text-white text-lg font-bold">✕</button>
+        <button id="close-modal-detalles" class="absolute top-4 right-4 text-gray-400 hover:text-white text-lg font-bold">✕</button>
         <span class="text-dorado-primary text-xs uppercase tracking-widest font-semibold block mb-1">Distribución del espacio</span>
         <h3 id="modal-cabana-titulo" class="font-['Cinzel'] text-2xl text-white mb-4">Detalles de la Cabaña</h3>
         <p id="modal-cabana-descripcion" class="text-xs text-gray-300 leading-relaxed mb-6 font-light bg-bosque-dark/60 p-4 rounded-xl border border-white/5"></p>
@@ -390,10 +366,10 @@ import '../styles/global.css';
           <div id="modal-cabana-galeria" class="grid grid-cols-2 sm:grid-cols-3 gap-3"></div>
         </div>
         <div class="mt-8 pt-4 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-3">
-          <button type="button" id="modal-btn-regresar" class="w-full sm:w-auto bg-bosque-dark hover:bg-white/10 text-gray-300 px-5 py-2.5 rounded-xl text-xs font-medium transition border border-white/10">
+          <button id="modal-btn-regresar" class="w-full sm:w-auto bg-bosque-dark hover:bg-white/10 text-gray-300 px-5 py-2.5 rounded-xl text-xs font-medium transition border border-white/10">
             ← Volver a Alojamientos
           </button>
-          <button type="button" id="modal-btn-reservar-directo" class="w-full sm:w-auto bg-dorado-primary hover:bg-dorado-light text-bosque-dark px-6 py-2.5 rounded-xl text-xs font-bold transition flex items-center justify-center gap-1.5">
+          <button id="modal-btn-reservar-directo" class="w-full sm:w-auto bg-dorado-primary hover:bg-dorado-light text-bosque-dark px-6 py-2.5 rounded-xl text-xs font-bold transition flex items-center justify-center gap-1.5">
             Ir a reservar esta cabaña <i data-lucide="arrow-right" class="w-4 h-4"></i>
           </button>
         </div>
@@ -403,14 +379,14 @@ import '../styles/global.css';
     <!-- MODAL DE RESEÑAS (TEXTO FIJO / QUEMADO PROFESIONAL) -->
     <div id="modal-resenas" class="fixed inset-0 z-50 bg-black/85 backdrop-blur-md hidden items-center justify-center p-4">
       <div class="bg-bosque-card border border-white/10 w-full max-w-lg rounded-3xl p-6 shadow-2xl relative max-h-[90vh] overflow-y-auto">
-        <button type="button" id="close-modal-resenas" class="absolute top-4 right-4 text-gray-400 hover:text-white text-lg font-bold">✕</button>
+        <button id="close-modal-resenas" class="absolute top-4 right-4 text-gray-400 hover:text-white text-lg font-bold">✕</button>
         <h3 class="font-['Cinzel'] text-xl text-white mb-1">Opiniones de Visitantes</h3>
         <p class="text-xs text-gray-400 mb-6">Conoce las experiencias de quienes han visitado la Reserva Ecológica Valentura</p>
-
+        
         <div class="space-y-3">
           <h4 class="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2">Reseñas de la comunidad</h4>
           <div class="space-y-3 max-h-72 overflow-y-auto pr-1">
-
+            
             <div class="bg-bosque-dark/80 p-3.5 rounded-xl border border-white/5 text-xs">
               <div class="flex justify-between items-center mb-1">
                 <span class="font-semibold text-white">Carlos Mendoza</span>
@@ -450,229 +426,223 @@ import '../styles/global.css';
 
     <!-- SCRIPT DE FUNCIONALIDAD COMPLETA -->
     <script>
-      const NUMEROS_RESERVA = ['593994689899', '593982363284'];
+      let alojamientoSeleccionado = 'Cabaña Familiar Bosque';
+      let precioSeleccionado = 70;
+      let numeroNoches = 2;
 
-      const detallesCabanas = {
-        familiar: {
-          titulo: 'Cabaña Familiar Bosque',
-          descripcion: 'Ideal para familias o grupos que buscan descanso y comodidad rodeados del bosque nublado de Milpe, con espacios amplios y conexión directa con la naturaleza.',
-          comodidades: [
-            '3 habitaciones privadas',
-            'Sala acogedora de descanso',
-            'Baño privado con agua caliente',
-            'Wi-Fi de alta velocidad',
-            'Entorno natural silencioso',
-            'Capacidad familiar cómoda'
-          ],
-          imagenes: ['/cabaña-principal.jpg', '/cabaña-secundaria.jpg', '/hero-background-ia.jpg']
-        },
-        nido: {
-          titulo: 'Cabaña Nido',
-          descripcion: 'Un espacio íntimo y cálido pensado para parejas o viajeros que desean desconectarse con una vista privilegiada hacia el bosque.',
-          comodidades: [
-            '1 habitación amplia',
-            '2 camas confortables',
-            'Sala de estar integrada',
-            'Wi-Fi disponible',
-            'Vista directa al bosque',
-            'Ambiente tranquilo y acogedor'
-          ],
-          imagenes: ['/cabaña-secundaria.jpg', '/cabaña-principal.jpg', '/cascada.jpg']
-        }
-      };
-
-      const cabanaSelect = document.getElementById('cabana-select');
-      const nochesSelect = document.getElementById('noches-select');
-      const adultosSelect = document.getElementById('adultos-select');
-      const ninosSelect = document.getElementById('ninos-select');
-      const fechaEntrada = document.getElementById('fecha-entrada');
-      const fechaSalida = document.getElementById('fecha-salida');
-      const resumenNombre = document.getElementById('resumen-nombre');
-      const resumenPrecio = document.getElementById('resumen-precio');
-      const resumenTotal = document.getElementById('resumen-total');
-      const estadoEnvioWa = document.getElementById('estado-envio-wa');
-
-      function actualizarResumen() {
-        const option = cabanaSelect?.options[cabanaSelect.selectedIndex];
-        const nombre = option?.dataset.nombre || 'Cabaña Familiar Bosque';
-        const precioPorNoche = Number(option?.dataset.precio || 70);
-        const noches = Number(nochesSelect?.value || 2);
-        const total = precioPorNoche * noches;
-
-        if (resumenNombre) resumenNombre.textContent = `${nombre} (${noches} ${noches === 1 ? 'noche' : 'noches'})`;
-        if (resumenPrecio) resumenPrecio.textContent = `$${total}`;
-        if (resumenTotal) resumenTotal.textContent = `$${total}`;
-      }
-
-      function construirMensajeReserva() {
-        const option = cabanaSelect?.options[cabanaSelect.selectedIndex];
-        const nombreCabana = option?.dataset.nombre || 'Cabaña Familiar Bosque';
-        const precioPorNoche = Number(option?.dataset.precio || 70);
-        const noches = Number(nochesSelect?.value || 2);
-        const total = precioPorNoche * noches;
-        const entrada = fechaEntrada?.value || 'Por definir';
-        const salida = fechaSalida?.value || 'Por definir';
-        const adultos = adultosSelect?.value || '2 Adultos';
-        const ninos = ninosSelect?.value || '0 Niños';
-        const pago = document.querySelector('input[name="pago"]:checked')?.value || 'Transferencia / Depósito';
-
-        return `Hola Reserva Ecológica Valentura, deseo realizar una consulta de reserva:
-• Cabaña: ${nombreCabana}
-• Entrada: ${entrada}
-• Salida: ${salida}
-• Duración: ${noches} ${noches === 1 ? 'noche' : 'noches'}
-• Huéspedes: ${adultos}, ${ninos}
-• Método de pago: ${pago}
-• Total estimado: $${total}`;
-      }
-
-      function abrirWhatsAppNumero(numero, mensaje) {
-        const url = `https://wa.me/${numero}?text=${encodeURIComponent(mensaje)}`;
-        window.open(url, '_blank', 'noopener,noreferrer');
-      }
-
-      [cabanaSelect, nochesSelect].forEach((el) => {
-        el?.addEventListener('change', actualizarResumen);
+      // Inicializar iconos planos de Lucide
+      document.addEventListener("DOMContentLoaded", () => {
+        //@ts-ignore
+        if (typeof lucide !== 'undefined') { lucide.createIcons(); }
       });
 
-      // Botones "Reservar" en las tarjetas de cabañas
-      document.querySelectorAll('.btn-reservar-card').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const tipo = btn.dataset.cabanaTipo;
-          if (cabanaSelect && tipo) {
-            cabanaSelect.value = tipo;
-            actualizarResumen();
-          }
-          document.getElementById('reserva')?.scrollIntoView({ behavior: 'smooth' });
-        });
-      });
-
-      // Enviar a ambos números de WhatsApp
-      document.getElementById('btn-whatsapp-ambos')?.addEventListener('click', async () => {
-        const mensaje = construirMensajeReserva();
-
-        try {
-          await navigator.clipboard?.writeText(mensaje);
-        } catch (_) {}
-
-        abrirWhatsAppNumero(NUMEROS_RESERVA[0], mensaje);
-        setTimeout(() => {
-          abrirWhatsAppNumero(NUMEROS_RESERVA[1], mensaje);
-        }, 450);
-
-        if (estadoEnvioWa) {
-          estadoEnvioWa.textContent = 'Se abrieron ambos chats de WhatsApp y se copió el mensaje por si el navegador bloqueó alguna ventana.';
-          estadoEnvioWa.classList.remove('hidden');
-        }
-      });
-
-      // Botones individuales por número
-      document.querySelectorAll('.btn-whatsapp-individual').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const numero = btn.dataset.whatsapp;
-          if (numero) {
-            abrirWhatsAppNumero(numero, construirMensajeReserva());
-          }
-        });
-      });
-
-      // Modal de detalles e interior
-      const modalDetalles = document.getElementById('modal-cabana-detalles');
-      const modalTitulo = document.getElementById('modal-cabana-titulo');
-      const modalDescripcion = document.getElementById('modal-cabana-descripcion');
-      const modalLista = document.getElementById('modal-cabana-lista');
-      const modalGaleria = document.getElementById('modal-cabana-galeria');
-      let cabanaModalActual = 'familiar';
-
-      function abrirModalDetalles(tipo) {
-        const data = detallesCabanas[tipo] || detallesCabanas.familiar;
-        cabanaModalActual = tipo;
-        if (modalTitulo) modalTitulo.textContent = data.titulo;
-        if (modalDescripcion) modalDescripcion.textContent = data.descripcion;
-        if (modalLista) {
-          modalLista.innerHTML = data.comodidades
-            .map((item) => `<li class="bg-bosque-dark/60 px-3 py-2 rounded-lg border border-white/5">• ${item}</li>`)
-            .join('');
-        }
-        if (modalGaleria) {
-          modalGaleria.innerHTML = data.imagenes
-            .map((src) => `<img src="${src}" alt="${data.titulo}" class="w-full h-24 object-cover rounded-xl border border-white/10" />`)
-            .join('');
-        }
-        modalDetalles?.classList.remove('hidden');
-        modalDetalles?.classList.add('flex');
-      }
-
-      function cerrarModalDetalles() {
-        modalDetalles?.classList.add('hidden');
-        modalDetalles?.classList.remove('flex');
-      }
-
-      document.querySelectorAll('.btn-detalles').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          abrirModalDetalles(btn.dataset.cabana || 'familiar');
-        });
-      });
-
-      document.getElementById('close-modal-detalles')?.addEventListener('click', cerrarModalDetalles);
-      document.getElementById('modal-btn-regresar')?.addEventListener('click', cerrarModalDetalles);
-      document.getElementById('modal-btn-reservar-directo')?.addEventListener('click', () => {
-        if (cabanaSelect) {
-          cabanaSelect.value = cabanaModalActual;
-          actualizarResumen();
-        }
-        cerrarModalDetalles();
-        document.getElementById('reserva')?.scrollIntoView({ behavior: 'smooth' });
-      });
-
-      // Modal de reseñas
-      const modalResenas = document.getElementById('modal-resenas');
-      document.getElementById('open-resenas-hero')?.addEventListener('click', () => {
-        modalResenas?.classList.remove('hidden');
-        modalResenas?.classList.add('flex');
-      });
-      document.getElementById('close-modal-resenas')?.addEventListener('click', () => {
-        modalResenas?.classList.add('hidden');
-        modalResenas?.classList.remove('flex');
-      });
-
-      // Cerrar modales al hacer clic fuera del contenido
-      [modalDetalles, modalResenas].forEach((modal) => {
-        modal?.addEventListener('click', (e) => {
-          if (e.target === modal) {
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
-          }
-        });
-      });
-
-      // Resaltar enlace activo en el navbar al hacer scroll
-      const secciones = document.querySelectorAll('section[id]');
+      // Resaltar sección activa en el menú al hacer scroll
+      const sections = document.querySelectorAll('section[id]');
       const navLinks = document.querySelectorAll('.nav-link');
 
       window.addEventListener('scroll', () => {
-        let actual = 'inicio';
-        secciones.forEach((sec) => {
-          const top = sec.offsetTop - 120;
-          if (window.scrollY >= top) {
-            actual = sec.getAttribute('id') || 'inicio';
+        let scrollY = window.pageYOffset;
+        sections.forEach(section => {
+          const sectionHeight = (section as HTMLElement).offsetHeight;
+          const sectionTop = (section as HTMLElement).offsetTop - 100;
+          const sectionId = section.getAttribute('id');
+          if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+            navLinks.forEach(link => {
+              link.classList.remove('text-dorado-primary', 'border-b', 'border-dorado-primary');
+              if (link.getAttribute('data-section') === sectionId) {
+                link.classList.add('text-dorado-primary', 'border-b', 'border-dorado-primary');
+              }
+            });
           }
-        });
-
-        navLinks.forEach((link) => {
-          const esActivo = link.getAttribute('data-section') === actual;
-          link.classList.toggle('text-dorado-primary', esActivo);
-          link.classList.toggle('font-semibold', esActivo);
         });
       });
 
-      // Inicializar resumen e iconos de Lucide
-      document.addEventListener('DOMContentLoaded', () => {
-        actualizarResumen();
-        // @ts-ignore
-        if (typeof lucide !== 'undefined') {
-          lucide.createIcons();
+      // Navegación fluida
+      navLinks.forEach(link => {
+        link.addEventListener('click', (e) => {
+          e.preventDefault();
+          const targetId = link.getAttribute('href');
+          if (targetId && targetId.startsWith('#')) {
+            document.querySelector(targetId)?.scrollIntoView({ behavior: 'smooth' });
+          }
+        });
+      });
+
+      const cabanaSelect = document.getElementById('cabana-select') as HTMLSelectElement;
+      const cardFamiliar = document.getElementById('card-familiar');
+      const cardNido = document.getElementById('card-nido');
+
+      function actualizarResumen() {
+        const elementoNombre = document.getElementById('resumen-nombre');
+        const elementoPrecio = document.getElementById('resumen-precio');
+        const elementoTotal = document.getElementById('resumen-total');
+        if (elementoNombre) elementoNombre.textContent = `${alojamientoSeleccionado} (${numeroNoches} ${numeroNoches === 1 ? 'noche' : 'noches'})`;
+        if (elementoPrecio) elementoPrecio.textContent = `$${precioSeleccionado * numeroNoches}`;
+        if (elementoTotal) elementoTotal.textContent = `$${precioSeleccionado * numeroNoches}`;
+      }
+
+      function resaltarCabanaVisual(tipo: string) {
+        if (cardFamiliar && cardNido) {
+          cardFamiliar.classList.remove('ring-2', 'ring-dorado-primary', 'scale-[1.02]');
+          cardNido.classList.remove('ring-2', 'ring-dorado-primary', 'scale-[1.02]');
+          if (tipo === 'familiar') {
+            cardFamiliar.classList.add('ring-2', 'ring-dorado-primary', 'scale-[1.02]');
+          } else {
+            cardNido.classList.add('ring-2', 'ring-dorado-primary', 'scale-[1.02]');
+          }
         }
+      }
+
+      // Cambio en el selector del formulario
+      cabanaSelect?.addEventListener('change', () => {
+        const selectedOption = cabanaSelect.options[cabanaSelect.selectedIndex];
+        alojamientoSeleccionado = selectedOption.getAttribute('data-nombre') || 'Cabaña Familiar Bosque';
+        precioSeleccionado = parseInt(selectedOption.getAttribute('data-precio') || '70');
+        resaltarCabanaVisual(cabanaSelect.value);
+        actualizarResumen();
+      });
+
+      // Selector de noches
+      const nochesSelect = document.getElementById('noches-select') as HTMLSelectElement;
+      nochesSelect?.addEventListener('change', () => {
+        numeroNoches = parseInt(nochesSelect.value);
+        actualizarResumen();
+      });
+
+      // Botones Reservar en las tarjetas
+      const actionBtns = document.querySelectorAll('.btn-reservar-card');
+      actionBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const tipoCabana = btn.getAttribute('data-cabana-tipo') || 'familiar';
+          alojamientoSeleccionado = btn.getAttribute('data-nombre') || 'Cabaña Familiar Bosque';
+          precioSeleccionado = parseInt(btn.getAttribute('data-precio') || '70');
+          
+          if (cabanaSelect) {
+            cabanaSelect.value = tipoCabana;
+          }
+          resaltarCabanaVisual(tipoCabana);
+          document.querySelector('#reserva')?.scrollIntoView({ behavior: 'smooth' });
+          actualizarResumen();
+        });
+      });
+
+      // WhatsApp profesional
+      document.getElementById('btn-whatsapp-reserva')?.addEventListener('click', () => {
+        const fechaEntrada = (document.getElementById('fecha-entrada') as HTMLInputElement)?.value;
+        const fechaSalida = (document.getElementById('fecha-salida') as HTMLInputElement)?.value;
+        const adultos = (document.getElementById('adultos-select') as HTMLSelectElement)?.value;
+        const ninos = (document.getElementById('ninos-select') as HTMLSelectElement)?.value;
+        const metodoPago = (document.querySelector('input[name="pago"]:checked') as HTMLInputElement)?.value || 'Por definir';
+        if (!fechaEntrada || !fechaSalida) {
+          alert('Por favor selecciona las fechas de entrada y salida.');
+          return;
+        }
+        const mensaje = `Hola Reserva Ecologica Valentura,\n\nDeseo realizar la siguiente reserva:\n\n- Alojamiento: ${alojamientoSeleccionado}\n- Estancia: ${numeroNoches} ${numeroNoches === 1 ? 'noche' : 'noches'}\n- Entrada: ${fechaEntrada}\n- Salida: ${fechaSalida}\n- Huespedes: ${adultos}, ${ninos}\n- Metodo de Pago: ${metodoPago}\n- Total: $${precioSeleccionado * numeroNoches}\n\nTienen disponibilidad?`;
+        window.open(`https://wa.me/593994689899?text=${encodeURIComponent(mensaje)}`, '_blank');
+      });
+
+      // Modal Detalles Cabañas
+      const modalDetalles = document.getElementById('modal-cabana-detalles');
+      const closeDetallesBtn = document.getElementById('close-modal-detalles');
+      const modalRegresarBtn = document.getElementById('modal-btn-regresar');
+      const modalTitulo = document.getElementById('modal-cabana-titulo');
+      const modalDesc = document.getElementById('modal-cabana-descripcion');
+      const modalLista = document.getElementById('modal-cabana-lista');
+      const modalGaleria = document.getElementById('modal-cabana-galeria');
+      const btnReservarDirecto = document.getElementById('modal-btn-reservar-directo');
+
+      const datosCabanas: Record<string, { titulo: string; descripcion: string; caracteristicas: string[]; imagenes: string[]; nombreReserva: string; precio: number }> = {
+        familiar: {
+          titulo: 'Cabaña Familiar Bosque ($70/noche)',
+          descripcion: 'Espaciosa cabaña de madera ideal para familias o grupos de amigos. Ofrece una distribución amplia con 3 dormitorios privados y una sala acogedora para descansar.',
+          caracteristicas: [
+            'Cabaña principal',
+            'Cama principal',
+            'Sala acogedora',
+            'Sala de estar',
+            'Baño privado con agua caliente',
+            'Conexión Wi-Fi de alta velocidad'
+          ],
+          imagenes: ['/cabaña-principal.jpg', '/cama-principal.jpg', '/sala-acogedora.jpg', '/sala-estar.jpg'],
+          nombreReserva: 'Cabaña Familiar Bosque',
+          precio: 70
+        },
+        nido: {
+          titulo: 'Cabaña Nido ($40/noche)',
+          descripcion: 'Acogedora cabaña pensada para descanso en pareja o pequeños grupos. Dispone de 1 habitación espaciosa equipada con 2 camas confortables y sala de estar.',
+          caracteristicas: [
+            '1 Habitación amplia',
+            '2 Camas confortables',
+            'Sala de estar integrada',
+            'Baño privado con agua caliente',
+            'Conexión Wi-Fi',
+            'Vista panorámica al bosque'
+          ],
+          imagenes: ['/cabaña-secundaria.jpg', '/2-camas-confortables.jpg', '/sala-estar-2.jpg', '/vista-bosque-2.jpg'],
+          nombreReserva: 'Cabaña Nido',
+          precio: 40
+        }
+      };
+
+      document.querySelectorAll('.btn-detalles').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const tipo = btn.getAttribute('data-cabana') || 'familiar';
+          const info = datosCabanas[tipo];
+
+          if (info && modalTitulo && modalDesc && modalLista && modalGaleria) {
+            modalTitulo.textContent = info.titulo;
+            modalDesc.textContent = info.descripcion;
+
+            modalLista.innerHTML = info.caracteristicas.map(item => `
+              <li class="bg-bosque-dark/80 p-2.5 rounded-xl border border-white/5 flex items-center">${item}</li>
+            `).join('');
+
+            modalGaleria.innerHTML = info.imagenes.map(img => `
+              <div class="h-28 rounded-xl overflow-hidden border border-white/10">
+                <img src="${img}" class="w-full h-full object-cover hover:scale-105 transition duration-300" />
+              </div>
+            `).join('');
+
+            if (btnReservarDirecto) {
+              btnReservarDirecto.onclick = () => {
+                alojamientoSeleccionado = info.nombreReserva;
+                precioSeleccionado = info.precio;
+                if (cabanaSelect) cabanaSelect.value = tipo;
+                resaltarCabanaVisual(tipo);
+                modalDetalles?.classList.add('hidden');
+                modalDetalles?.classList.remove('flex');
+                document.querySelector('#reserva')?.scrollIntoView({ behavior: 'smooth' });
+                actualizarResumen();
+              };
+            }
+
+            modalDetalles?.classList.remove('hidden');
+            modalDetalles?.classList.add('flex');
+          }
+        });
+      });
+
+      const cerrarModalDetalles = () => {
+        modalDetalles?.classList.add('hidden');
+        modalDetalles?.classList.remove('flex');
+      };
+
+      closeDetallesBtn?.addEventListener('click', cerrarModalDetalles);
+      modalRegresarBtn?.addEventListener('click', () => {
+        cerrarModalDetalles();
+        document.querySelector('#hospedaje')?.scrollIntoView({ behavior: 'smooth' });
+      });
+
+      // Modal de Reseñas (Texto fijo / quemado profesional)
+      const modalResenas = document.getElementById('modal-resenas');
+      document.getElementById('open-resenas-hero')?.addEventListener('click', () => { 
+        modalResenas?.classList.remove('hidden'); 
+        modalResenas?.classList.add('flex'); 
+      });
+
+      document.getElementById('close-modal-resenas')?.addEventListener('click', () => {
+        modalResenas?.classList.add('hidden');
+        modalResenas?.classList.remove('flex');
       });
     </script>
   </body>
